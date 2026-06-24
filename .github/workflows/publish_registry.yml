@@ -2,7 +2,11 @@ name: Publish Registry
 
 on:
   push:
-    branches: [ "main" ]
+    branches:
+      - master
+    paths:
+      - 'packs/**'
+      - 'scripts/build_registry.js'
 
 jobs:
   build-and-publish:
@@ -11,7 +15,7 @@ jobs:
       contents: write
 
     steps:
-      - name: Checkout repository
+      - name: Checkout code
         uses: actions/checkout@v4
 
       - name: Setup Node.js
@@ -19,17 +23,20 @@ jobs:
         with:
           node-version: '20'
 
-      - name: Install dependencies
-        run: npm install
+      - name: Build Registry
+        run: node scripts/build_registry.js
 
-      - name: Build registry
-        run: npm run build
+      - name: Update latest release tag
+        run: |
+          git config user.name "GitHub Actions"
+          git config user.email "actions@github.com"
+          git tag -f latest
+          git push -f origin latest
 
-      - name: Update Continuous Release
-        uses: softprops/action-gh-release@v1
+      - name: Publish Release Asset
+        uses: softprops/action-gh-release@v2
         with:
           tag_name: latest
           name: Latest Registry
           files: registry.json
-          draft: false
-          prerelease: false
+          fail_on_unmatched_files: true

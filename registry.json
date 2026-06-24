@@ -1,4 +1,6 @@
 {
+  "schemaVersion": 1,
+  "updatedAt": "2026-06-24T08:35:07.321Z",
   "packs": [
     {
       "id": "ja-en-common",
