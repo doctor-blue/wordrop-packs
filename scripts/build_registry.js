@@ -65,7 +65,7 @@ function buildRegistry() {
                 categories: manifest.categories || [],
                 wordCount: wordCount,
                 sizeBytes: sizeBytes,
-                downloadURL: `https://raw.githubusercontent.com/${OWNER}/${REPO}/main/packs/${packId}/data.wordrop`
+                downloadURL: `https://raw.githubusercontent.com/${OWNER}/${REPO}/master/packs/${packId}/data.wordrop`
             };
 
             registry.packs.push(packInfo);
