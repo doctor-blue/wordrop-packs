@@ -1,0 +1,8 @@
+{
+  "name": "Vietnamese to English Common",
+  "description": "Common words and phrases for Vietnamese speakers.",
+  "languagePair": "vi→en",
+  "version": 1,
+  "tags": ["common", "free"],
+  "categories": ["Common", "Beginner"]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "Vietnamese to English PM",
+  "description": "Project Management terms for Vietnamese speakers.",
+  "languagePair": "vi→en",
+  "version": 1,
+  "tags": ["pm", "professional"],
+  "categories": ["Project Management", "Advanced"]
+}

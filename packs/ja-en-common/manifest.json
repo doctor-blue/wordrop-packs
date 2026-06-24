@@ -1,0 +1,8 @@
+{
+  "name": "Japanese to English Common",
+  "description": "Common words and phrases for Japanese speakers.",
+  "languagePair": "ja→en",
+  "version": 1,
+  "tags": ["common", "free"],
+  "categories": ["Common", "Beginner"]
+}

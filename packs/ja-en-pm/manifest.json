@@ -1,0 +1,8 @@
+{
+  "name": "Japanese to English PM",
+  "description": "Project Management terms for Japanese speakers.",
+  "languagePair": "ja→en",
+  "version": 1,
+  "tags": ["pm", "professional"],
+  "categories": ["Project Management", "Advanced"]
+}

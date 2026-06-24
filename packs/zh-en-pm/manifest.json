@@ -1,0 +1,8 @@
+{
+  "name": "Chinese to English PM",
+  "description": "Project Management terms for Chinese speakers.",
+  "languagePair": "zh→en",
+  "version": 1,
+  "tags": ["pm", "professional"],
+  "categories": ["Project Management", "Advanced"]
+}

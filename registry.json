@@ -1,0 +1,112 @@
+{
+  "packs": [
+    {
+      "id": "ja-en-common",
+      "name": "Japanese to English Common",
+      "description": "Common words and phrases for Japanese speakers.",
+      "languagePair": "ja→en",
+      "version": 1,
+      "tags": [
+        "common",
+        "free"
+      ],
+      "categories": [
+        "Common",
+        "Beginner"
+      ],
+      "wordCount": 1010,
+      "sizeBytes": 261947,
+      "downloadURL": "https://raw.githubusercontent.com/owner/wordrop-packs/main/packs/ja-en-common/data.wordrop"
+    },
+    {
+      "id": "ja-en-pm",
+      "name": "Japanese to English PM",
+      "description": "Project Management terms for Japanese speakers.",
+      "languagePair": "ja→en",
+      "version": 1,
+      "tags": [
+        "pm",
+        "professional"
+      ],
+      "categories": [
+        "Project Management",
+        "Advanced"
+      ],
+      "wordCount": 218,
+      "sizeBytes": 74071,
+      "downloadURL": "https://raw.githubusercontent.com/owner/wordrop-packs/main/packs/ja-en-pm/data.wordrop"
+    },
+    {
+      "id": "vi-en-common",
+      "name": "Vietnamese to English Common",
+      "description": "Common words and phrases for Vietnamese speakers.",
+      "languagePair": "vi→en",
+      "version": 1,
+      "tags": [
+        "common",
+        "free"
+      ],
+      "categories": [
+        "Common",
+        "Beginner"
+      ],
+      "wordCount": 1010,
+      "sizeBytes": 250348,
+      "downloadURL": "https://raw.githubusercontent.com/owner/wordrop-packs/main/packs/vi-en-common/data.wordrop"
+    },
+    {
+      "id": "vi-en-pm",
+      "name": "Vietnamese to English PM",
+      "description": "Project Management terms for Vietnamese speakers.",
+      "languagePair": "vi→en",
+      "version": 1,
+      "tags": [
+        "pm",
+        "professional"
+      ],
+      "categories": [
+        "Project Management",
+        "Advanced"
+      ],
+      "wordCount": 218,
+      "sizeBytes": 69749,
+      "downloadURL": "https://raw.githubusercontent.com/owner/wordrop-packs/main/packs/vi-en-pm/data.wordrop"
+    },
+    {
+      "id": "zh-en-common",
+      "name": "Chinese to English Common",
+      "description": "Common words and phrases for Chinese speakers.",
+      "languagePair": "zh→en",
+      "version": 1,
+      "tags": [
+        "common",
+        "free"
+      ],
+      "categories": [
+        "Common",
+        "Beginner"
+      ],
+      "wordCount": 1010,
+      "sizeBytes": 236937,
+      "downloadURL": "https://raw.githubusercontent.com/owner/wordrop-packs/main/packs/zh-en-common/data.wordrop"
+    },
+    {
+      "id": "zh-en-pm",
+      "name": "Chinese to English PM",
+      "description": "Project Management terms for Chinese speakers.",
+      "languagePair": "zh→en",
+      "version": 1,
+      "tags": [
+        "pm",
+        "professional"
+      ],
+      "categories": [
+        "Project Management",
+        "Advanced"
+      ],
+      "wordCount": 218,
+      "sizeBytes": 69121,
+      "downloadURL": "https://raw.githubusercontent.com/owner/wordrop-packs/main/packs/zh-en-pm/data.wordrop"
+    }
+  ]
+}
