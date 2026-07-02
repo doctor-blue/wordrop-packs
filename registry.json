@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-06-24T08:35:07.321Z",
+  "updatedAt": "2026-07-02T13:20:00.000Z",
   "packs": [
     {
       "id": "ja-en-common",
@@ -109,6 +109,46 @@
       "wordCount": 218,
       "sizeBytes": 69121,
       "downloadURL": "https://raw.githubusercontent.com/owner/wordrop-packs/main/packs/zh-en-pm/data.wordrop"
+    },
+    {
+      "id": "vi-en-ielts",
+      "name": "Cambridge Vocabulary For IELTS",
+      "description": "Cambridge Vocabulary For IELTS for Vietnamese speakers.",
+      "languagePair": "vi→en",
+      "version": 1,
+      "tags": [
+        "ielts",
+        "academic",
+        "professional"
+      ],
+      "categories": [
+        "IELTS",
+        "Academic",
+        "Advanced"
+      ],
+      "wordCount": 1824,
+      "sizeBytes": 463972,
+      "downloadURL": "https://raw.githubusercontent.com/owner/wordrop-packs/main/packs/vi-en-ielts/data.wordrop"
+    },
+    {
+      "id": "zh-en-ielts",
+      "name": "Cambridge Vocabulary For IELTS",
+      "description": "Cambridge Vocabulary For IELTS for Chinese speakers.",
+      "languagePair": "zh→en",
+      "version": 1,
+      "tags": [
+        "ielts",
+        "academic",
+        "professional"
+      ],
+      "categories": [
+        "IELTS",
+        "Academic",
+        "Advanced"
+      ],
+      "wordCount": 1824,
+      "sizeBytes": 433111,
+      "downloadURL": "https://raw.githubusercontent.com/owner/wordrop-packs/main/packs/zh-en-ielts/data.wordrop"
     }
   ]
 }
